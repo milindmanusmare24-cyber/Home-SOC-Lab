@@ -1,8 +1,8 @@
-\# Home SOC Lab: Threat Detection \& Investigation with Wazuh
+# Home SOC Lab: Threat Detection \& Investigation with Wazuh
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -14,39 +14,38 @@ The lab uses a virtualized environment consisting of Kali Linux, Windows Enterpr
 
 
 
-\---
 
 
 
-\## Objectives
+## Objectives
 
 
 
-\* Build a functional home SOC environment using free and open-source tools.
+* Build a functional home SOC environment using free and open-source tools.
 
-\* Deploy and configure Wazuh for centralized security monitoring.
+* Deploy and configure Wazuh for centralized security monitoring.
 
-\* Monitor a Windows endpoint using the Wazuh Agent and Sysmon.
+* Monitor a Windows endpoint using the Wazuh Agent and Sysmon.
 
-\* Generate security events through controlled attack simulations.
+* Generate security events through controlled attack simulations.
 
-\* Detect and investigate suspicious authentication and system activity.
+* Detect and investigate suspicious authentication and system activity.
 
-\* Analyze security logs and correlate events.
+* Analyze security logs and correlate events.
 
-\* Map observed activity to the MITRE ATT\&CK framework.
+* Map observed activity to the MITRE ATT\&CK framework.
 
-\* Develop and test custom detection logic.
-
-\* Document the complete SOC workflow and investigation findings.
-
-
-
-\---
+* Develop and test custom detection logic.
+ 
+* Document the complete SOC workflow and investigation findings.
 
 
 
-\## Lab Architecture
+---
+
+
+
+## Lab Architecture
 
 
 
@@ -66,7 +65,7 @@ The lab consists of three primary virtual machines:
 
 
 
-\### Security Monitoring Flow
+### Security Monitoring Flow
 
 
 
@@ -122,37 +121,34 @@ Windows Enterprise
 
 
 
-\---
+
+
+## Technologies \& Tools
 
 
 
-\## Technologies \& Tools
+* \*\*Wazuh\*\* — SIEM/XDR and centralized security monitoring
+
+* \*\*Sysmon\*\* — Windows system and process telemetry
+
+* \*\*Windows Enterprise\*\* — monitored endpoint
+
+* \*\*Ubuntu Server\*\* — Wazuh server
+
+* \*\*Kali Linux\*\* — attack simulation
+
+* \*\*VirtualBox\*\* — virtualization platform
+
+* \*\*Hydra\*\* — controlled authentication attack simulation
+
+* \*\*MITRE ATT\&CK\*\* — adversary behavior and technique mapping
 
 
 
-\* \*\*Wazuh\*\* — SIEM/XDR and centralized security monitoring
-
-\* \*\*Sysmon\*\* — Windows system and process telemetry
-
-\* \*\*Windows Enterprise\*\* — monitored endpoint
-
-\* \*\*Ubuntu Server\*\* — Wazuh server
-
-\* \*\*Kali Linux\*\* — attack simulation
-
-\* \*\*VirtualBox\*\* — virtualization platform
-
-\* \*\*Hydra\*\* — controlled authentication attack simulation
-
-\* \*\*MITRE ATT\&CK\*\* — adversary behavior and technique mapping
 
 
 
-\---
-
-
-
-\## SOC Workflow
+## SOC Workflow
 
 
 
